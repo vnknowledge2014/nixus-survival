@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Linux &amp; Nix Lab — Học Linux, Nix, Flakes &amp; NixOS Trực Quan</title>
+    <meta
+      name="description"
+      content="Học Linux, SRE/Kernel, Nix, Ngôn ngữ Cấu hình Nix, Flakes, nix-darwin (macOS), NixOS và Nix trên Ubuntu/Arch/Fedora qua 82 bài học isometric, terminal ảo, Rust WASM, SQLite nội bộ và AI Tutor Ollama."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var s = localStorage.getItem('color-scheme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        }
+        var l = localStorage.getItem('linux-lab-locale');
+        if (l === 'en' || l === 'vi') {
+          document.documentElement.lang = l;
+        }
+      } catch (e) {}
+    </script>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Linux &amp; Nix Lab — Interactive Visual Linux &amp; NixOS Primer" />
+    <meta
+      property="og:description"
+      content="82 interactive visual lessons covering Linux Foundations, SRE/Kernel Internals, Nix Config Language, Rust WASM Evaluator, Store, Flakes, Derivations, macOS nix-darwin, NixOS Modules, local SQLite, and Ollama AI Tutor."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      :root:has(> head > meta[name='color-scheme'][content='dark']) {
+        color-scheme: dark;
+      }
+      :root:has(> head > meta[name='color-scheme'][content='light']) {
+        color-scheme: light;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        font-family:
+          ui-sans-serif,
+          -apple-system,
+          BlinkMacSystemFont,
+          'SF Pro Display',
+          'Segoe UI',
+          Inter,
+          system-ui,
+          sans-serif;
+        background-color: #f6f8f9;
+        color: #132029;
+      }
+      @media (prefers-color-scheme: dark) {
+        html,
+        body {
+          background-color: #0c0f12;
+          color: #edf2f6;
+        }
+      }
+      html:has(> head > meta[name='color-scheme'][content='dark']),
+      html:has(> head > meta[name='color-scheme'][content='dark']) body {
+        background-color: #0c0f12;
+        color: #edf2f6;
+      }
+      html:has(> head > meta[name='color-scheme'][content='light']),
+      html:has(> head > meta[name='color-scheme'][content='light']) body {
+        background-color: #f6f8f9;
+        color: #132029;
+      }
+      #app {
+        min-height: 100dvh;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

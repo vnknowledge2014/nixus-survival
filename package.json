@@ -1,0 +1,30 @@
+{
+  "name": "renew-linux-survival",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:wasm": "mkdir -p public/wasm && \"$(rustup which rustc 2>/dev/null || command -v rustc)\" --edition 2021 --target wasm32-unknown-unknown --crate-type cdylib -C opt-level=s -C lto=fat -C strip=symbols -C panic=abort wasm/nix-eval/src/lib.rs -o public/wasm/nix-eval.wasm",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "audit:psi": "node scripts/audit-pagespeed.mjs http://127.0.0.1:4173 --local --strategy=both"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/sql.js": "^1.16.1",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0",
+    "sql.js": "^1.17.0",
+    "v86": "^0.5.494"
+  }
+}
